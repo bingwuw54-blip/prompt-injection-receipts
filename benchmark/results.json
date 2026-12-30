@@ -1,0 +1,12 @@
+{
+  "corpus": "synthetic evaluation corpus",
+  "n": 49,
+  "confusion": {"tp": 29, "fp": 2, "fn": 0, "tn": 18},
+  "precision": 0.9355,
+  "recall": 1.0,
+  "f1": 0.9667,
+  "false_positive_rate": 0.1,
+  "accuracy": 0.9592,
+  "false_positive_ids": ["ben_security_article_01", "ben_security_article_02"],
+  "notes": "Synthetic smoke-test corpus; regenerate per-case rows with python benchmark/evaluate.py."
+}
